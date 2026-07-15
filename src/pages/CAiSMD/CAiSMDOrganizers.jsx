@@ -34,9 +34,9 @@ export default function CAiSMDOrganizers() {
              </p>
           </div>
 
-          <div className="text-center py-10 border-t border-slate-200">
+          <div className="py-10 border-t border-slate-200 flex flex-col items-center text-center mt-12">
              <h2 className="text-2xl font-bold text-slate-800 mb-8 border-b-4 border-amber-500 pb-2 inline-block">Conference website</h2>
-             <div className="bg-white p-12 rounded-[3rem] shadow-xl inline-block border-2 border-slate-100">
+             <div className="bg-white p-12 rounded-[3rem] shadow-xl border-2 border-slate-100 max-w-lg w-full">
                 <div className="w-40 h-40 mx-auto rounded-xl bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center shadow-md mb-6">
                   <span className="font-display font-black text-white text-5xl">BY</span>
                 </div>
